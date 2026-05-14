@@ -1,0 +1,36 @@
+/* ── Reset & base ─────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fdf8f2;
+  color: #3b2a1e;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Nav responsive helpers ───────────────────────────────────────────────── */
+.nav-desktop   { display: flex; }
+.nav-hamburger { display: none; }
+
+@media (max-width: 640px) {
+  .nav-desktop   { display: none !important; }
+  .nav-hamburger { display: block !important; }
+}
+
+/* ── Focus styles ─────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #c9a87c;
+  outline-offset: 2px;
+}
+
+/* ── Scrollbar (webkit) ───────────────────────────────────────────────────── */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: #fdf8f2; }
+::-webkit-scrollbar-thumb { background: #c9a87c; border-radius: 3px; }
